@@ -1,0 +1,8 @@
+[package]
+org = "puneetmakwana"
+name = "testsaponly"
+version = "0.1.0"
+title = "TestSAPOnly"
+
+[build-options]
+sticky = true
